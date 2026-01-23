@@ -1,0 +1,265 @@
+@font-face {
+  font-family: hello;
+  src: url(./sunny_smile/Sunny\ Smile\ Demo.ttf);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: black;
+  color: wheat;
+}
+.main {
+  height: auto;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(95vw, 1fr));
+  grid-template-rows: 5vh 40vh 1fr;
+  gap: 1rem;
+  padding: 1rem 0.5rem;
+}
+
+nav {
+  border-radius: 10px;
+  background-color: cadetblue;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.2rem;
+}
+nav h2 {
+  font-size: 1.4rem;
+  font-family: hello;
+}
+nav #changeThemeBtn {
+  font-size: 1.6rem;
+  font-family: hello;
+  background-color: black;
+  padding: 0.2rem;
+  border-radius: 50%;
+}
+.container {
+  border-radius: 10px;
+  background-color: crimson;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: space-between;
+  gap: 2%;
+}
+.container .date {
+  height: 49%;
+  /* background-color: #fff; */
+  width: 100%;
+  color: #000;
+  padding: 1rem;
+}
+.container .temperatureDetails {
+  height: 49%;
+  /* background-color: #fff; */
+  width: 100%;
+  color: #000;
+  padding: 1.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  flex-direction: column;
+}
+.allElements {
+  /* background-color: coral; */
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  width: 100%;
+}
+.todo {
+  height: 25rem;
+  overflow: hidden;
+  min-width: 100%;
+  border-radius: 10px;
+  background-color: aquamarine;
+  /* padding: 0; */
+  overflow: hidden;
+  position: relative;
+}
+.todo img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.todo h2 {
+  position: absolute;
+  left: 50%;
+  bottom: 5%;
+  transform: translate(-50%, -5%);
+  text-align: center;
+  font-size: 2.5rem;
+  text-transform: uppercase;
+}
+.daily {
+  height: 25rem;
+  overflow: hidden;
+  min-width: 100%;
+  border-radius: 10px;
+  background-color: aquamarine;
+  /* padding: 0; */
+  overflow: hidden;
+  position: relative;
+}
+.daily img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.daily h2 {
+  position: absolute;
+  left: 50%;
+  bottom: 5%;
+  transform: translate(-50%, -5%);
+  text-align: center;
+  font-size: 2.5rem;
+  text-transform: uppercase;
+}
+.moti {
+  height: 25rem;
+  overflow: hidden;
+  min-width: 100%;
+  border-radius: 10px;
+  background-color: aquamarine;
+  /* padding: 0; */
+  overflow: hidden;
+  position: relative;
+}
+.moti img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.moti h2 {
+  position: absolute;
+  left: 50%;
+  bottom: 5%;
+  transform: translate(-50%, -5%);
+  text-align: center;
+  font-size: 2.5rem;
+  text-transform: uppercase;
+}
+.pomo {
+  height: 25rem;
+  overflow: hidden;
+  min-width: 100%;
+  border-radius: 10px;
+  background-color: aquamarine;
+  /* padding: 0; */
+  overflow: hidden;
+  position: relative;
+}
+.pomo img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.pomo h2 {
+  position: absolute;
+  left: 50%;
+  bottom: 5%;
+  transform: translate(-50%, -5%);
+  text-align: center;
+  font-size: 2.5rem;
+  text-transform: uppercase;
+}
+.goals {
+  height: 25rem;
+  overflow: hidden;
+  min-width: 100%;
+  border-radius: 10px;
+  background-color: aquamarine;
+  /* padding: 0; */
+  overflow: hidden;
+  position: relative;
+}
+.goals img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.goals h2 {
+  position: absolute;
+  left: 50%;
+  bottom: 5%;
+  transform: translate(-50%, -5%);
+  text-align: center;
+  font-size: 2.5rem;
+  text-transform: uppercase;
+}
+@media (max-width: 550px) {
+  .allElements {
+    /* background-color: coral; */
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    width: 100%;
+  }
+}
+.fullElements {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100vw;
+  /* overflow: hidden; */
+  display: none;
+}
+.fulltodo {
+  height: 100vh;
+  width: 100%;
+  background-color: crimson;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 6vh 1fr;
+}
+
+.fullElements .top {
+  /* height: 10%; */
+  background-color: azure;
+  padding: 1.5rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.fullElements .top button {
+  padding: 0.7rem 1.5rem;
+  outline: none;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+.fullElements .top button:active {
+  scale: 0.97;
+}
+.fullElements .bottom {
+  height: 100%;
+  background-color: sienna;
+}
